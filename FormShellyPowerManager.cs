@@ -30,15 +30,15 @@ namespace ShellyPowerManager
             SetUIState();
             switch (autoState)
             {
-                case "Default":
+                case "Active":
                     DefaultButton_Click(this, EventArgs.Empty);
                     CloseButton_Click(null, null);
                     break;
-                case "Preset":
+                case "Standby":
                     PresetButton_Click(this, EventArgs.Empty);
                     CloseButton_Click(null, null);
                     break;
-                case "Alt":
+                case "Optional":
                     AltSetButton_Click(this, EventArgs.Empty);
                     CloseButton_Click(null, null);
                     break;

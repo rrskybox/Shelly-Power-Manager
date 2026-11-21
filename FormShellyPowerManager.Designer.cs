@@ -200,11 +200,11 @@
             // 
             // DefaultButton
             // 
-            this.DefaultButton.Location = new System.Drawing.Point(135, 12);
+            this.DefaultButton.Location = new System.Drawing.Point(133, 12);
             this.DefaultButton.Name = "DefaultButton";
-            this.DefaultButton.Size = new System.Drawing.Size(60, 23);
+            this.DefaultButton.Size = new System.Drawing.Size(62, 23);
             this.DefaultButton.TabIndex = 15;
-            this.DefaultButton.Text = "Default";
+            this.DefaultButton.Text = "Active";
             this.DefaultButton.UseVisualStyleBackColor = true;
             this.DefaultButton.Click += new System.EventHandler(this.DefaultButton_Click);
             // 
@@ -214,7 +214,7 @@
             this.PresetButton.Name = "PresetButton";
             this.PresetButton.Size = new System.Drawing.Size(56, 23);
             this.PresetButton.TabIndex = 17;
-            this.PresetButton.Text = "Preset";
+            this.PresetButton.Text = "Standby";
             this.PresetButton.UseVisualStyleBackColor = true;
             this.PresetButton.Click += new System.EventHandler(this.PresetButton_Click);
             // 
@@ -642,7 +642,7 @@
             this.AltSetButton.Name = "AltSetButton";
             this.AltSetButton.Size = new System.Drawing.Size(56, 23);
             this.AltSetButton.TabIndex = 59;
-            this.AltSetButton.Text = "Alt Set";
+            this.AltSetButton.Text = "Optional";
             this.AltSetButton.UseVisualStyleBackColor = true;
             this.AltSetButton.Click += new System.EventHandler(this.AltSetButton_Click);
             // 
