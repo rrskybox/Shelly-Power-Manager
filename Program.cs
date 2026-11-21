@@ -9,11 +9,17 @@ namespace ShellyPowerManager
         /// The main entry point for the application.
         /// </summary>
         [STAThread]
-        static void Main()
+        static void Main(string[] args)
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new FormShellyPowerManager());
+            if (args.Length > 0)
+            {
+                try { Application.Run(new FormShellyPowerManager(args[0])); }
+                catch { }
+            }
+            else
+                Application.Run(new FormShellyPowerManager(null));
         }
     }
 }

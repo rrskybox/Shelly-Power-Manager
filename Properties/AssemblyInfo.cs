@@ -9,7 +9,7 @@ using System.Runtime.InteropServices;
 [assembly: AssemblyDescription("Power Relay Control using Shelly xPM modules")]
 [assembly: AssemblyConfiguration("")]
 [assembly: AssemblyCompany("TSXToolKit")]
-[assembly: AssemblyProduct("Shelly Poser Manager")]
+[assembly: AssemblyProduct("Shelly Power Manager")]
 [assembly: AssemblyCopyright("TSXToolKit")]
 [assembly: AssemblyTrademark("")]
 [assembly: AssemblyCulture("")]
