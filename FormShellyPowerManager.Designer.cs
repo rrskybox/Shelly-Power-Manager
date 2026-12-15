@@ -39,7 +39,7 @@
             this.PowerButton5 = new System.Windows.Forms.Button();
             this.CloseButton = new System.Windows.Forms.Button();
             this.DefaultButton = new System.Windows.Forms.Button();
-            this.PresetButton = new System.Windows.Forms.Button();
+            this.StandbyButton = new System.Windows.Forms.Button();
             this.StandbyCheckbox0 = new System.Windows.Forms.CheckBox();
             this.StandbyCheckbox1 = new System.Windows.Forms.CheckBox();
             this.StandbyCheckbox2 = new System.Windows.Forms.CheckBox();
@@ -98,6 +98,7 @@
             this.DefaultCheckBox14 = new System.Windows.Forms.CheckBox();
             this.DefaultCheckBox15 = new System.Windows.Forms.CheckBox();
             this.DefaultCheckBox0 = new System.Windows.Forms.CheckBox();
+            this.CheckButton = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
             // PowerButton0
@@ -190,7 +191,7 @@
             // 
             // CloseButton
             // 
-            this.CloseButton.Location = new System.Drawing.Point(232, 501);
+            this.CloseButton.Location = new System.Drawing.Point(233, 501);
             this.CloseButton.Name = "CloseButton";
             this.CloseButton.Size = new System.Drawing.Size(56, 23);
             this.CloseButton.TabIndex = 14;
@@ -208,15 +209,15 @@
             this.DefaultButton.UseVisualStyleBackColor = true;
             this.DefaultButton.Click += new System.EventHandler(this.DefaultButton_Click);
             // 
-            // PresetButton
+            // StandbyButton
             // 
-            this.PresetButton.Location = new System.Drawing.Point(201, 12);
-            this.PresetButton.Name = "PresetButton";
-            this.PresetButton.Size = new System.Drawing.Size(56, 23);
-            this.PresetButton.TabIndex = 17;
-            this.PresetButton.Text = "Standby";
-            this.PresetButton.UseVisualStyleBackColor = true;
-            this.PresetButton.Click += new System.EventHandler(this.PresetButton_Click);
+            this.StandbyButton.Location = new System.Drawing.Point(201, 12);
+            this.StandbyButton.Name = "StandbyButton";
+            this.StandbyButton.Size = new System.Drawing.Size(56, 23);
+            this.StandbyButton.TabIndex = 17;
+            this.StandbyButton.Text = "Standby";
+            this.StandbyButton.UseVisualStyleBackColor = true;
+            this.StandbyButton.Click += new System.EventHandler(this.StandbyButton_Click);
             // 
             // StandbyCheckbox0
             // 
@@ -806,6 +807,16 @@
             this.DefaultCheckBox0.UseVisualStyleBackColor = true;
             this.DefaultCheckBox0.CheckedChanged += new System.EventHandler(this.DefaultCheckBox0_CheckedChanged);
             // 
+            // CheckButton
+            // 
+            this.CheckButton.Location = new System.Drawing.Point(171, 501);
+            this.CheckButton.Name = "CheckButton";
+            this.CheckButton.Size = new System.Drawing.Size(56, 23);
+            this.CheckButton.TabIndex = 76;
+            this.CheckButton.Text = "Check";
+            this.CheckButton.UseVisualStyleBackColor = true;
+            this.CheckButton.Click += new System.EventHandler(this.CheckButton_Click);
+            // 
             // FormShellyPowerManager
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -813,6 +824,7 @@
             this.BackColor = System.Drawing.Color.DarkCyan;
             this.ClientSize = new System.Drawing.Size(327, 536);
             this.ControlBox = false;
+            this.Controls.Add(this.CheckButton);
             this.Controls.Add(this.DefaultCheckBox1);
             this.Controls.Add(this.DefaultCheckBox2);
             this.Controls.Add(this.DefaultCheckBox3);
@@ -871,7 +883,7 @@
             this.Controls.Add(this.StandbyCheckbox2);
             this.Controls.Add(this.StandbyCheckbox1);
             this.Controls.Add(this.StandbyCheckbox0);
-            this.Controls.Add(this.PresetButton);
+            this.Controls.Add(this.StandbyButton);
             this.Controls.Add(this.DefaultButton);
             this.Controls.Add(this.CloseButton);
             this.Controls.Add(this.PowerButton7);
@@ -904,7 +916,7 @@
         private System.Windows.Forms.Button PowerButton5;
         private System.Windows.Forms.Button CloseButton;
         private System.Windows.Forms.Button DefaultButton;
-        private System.Windows.Forms.Button PresetButton;
+        private System.Windows.Forms.Button StandbyButton;
         private System.Windows.Forms.CheckBox StandbyCheckbox0;
         private System.Windows.Forms.CheckBox StandbyCheckbox1;
         private System.Windows.Forms.CheckBox StandbyCheckbox2;
@@ -963,6 +975,7 @@
         private System.Windows.Forms.CheckBox DefaultCheckBox14;
         private System.Windows.Forms.CheckBox DefaultCheckBox15;
         private System.Windows.Forms.CheckBox DefaultCheckBox0;
+        private System.Windows.Forms.Button CheckButton;
     }
 }
 

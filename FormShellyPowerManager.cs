@@ -35,7 +35,7 @@ namespace ShellyPowerManager
                     CloseButton_Click(null, null);
                     break;
                 case "Standby":
-                    PresetButton_Click(this, EventArgs.Empty);
+                    StandbyButton_Click(this, EventArgs.Empty);
                     CloseButton_Click(null, null);
                     break;
                 case "Optional":
@@ -214,6 +214,11 @@ namespace ShellyPowerManager
             LightThemUp();
         }
 
+        private void CheckButton_Click(object sender, EventArgs e)
+        {
+            LightThemUp();
+        }
+
         private void LoadPresetsToCheckBoxes()
         {
             DefaultCheckBox0.Checked = Properties.Settings.Default.DB0;
@@ -306,7 +311,7 @@ namespace ShellyPowerManager
             LightThemUp();
         }
 
-        private void PresetButton_Click(object sender, EventArgs e)
+        private void StandbyButton_Click(object sender, EventArgs e)
         {
             int maxSwitch = driver.MaxSwitch;
             if (maxSwitch > 0)
@@ -748,6 +753,7 @@ namespace ShellyPowerManager
         }
 
         #endregion
+
     }
 }
 

@@ -3,7 +3,7 @@
 ; Non-commercial use only.
 
 #define MyAppName "Shelly Power Manager"
-#define MyAppVersion "1.1"
+#define MyAppVersion "1.2.0"
 #define MyAppPublisher "TSXToolKit"
 #define MyAppExeName "Shelly Power Manager.exe"
 #define DoubleAmp(Value) StringChange(Value, "&", "&&")
